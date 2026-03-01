@@ -1,0 +1,255 @@
+@media (max-width: 992px) { 
+
+    header{
+        display: none;
+    }
+
+        /* Heading Two Start */
+    #heading_two .container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+    }
+    #heading_two .container .mobile_menu{
+        display: flex;
+        align-items: center;
+        line-height: 0;
+    }
+        /* Heading Two End */
+
+        /* Offcanvus Start */
+        .offcanvas{
+        max-width: 330px;
+        width: 100%;
+    }
+    .offcanvas .mobile_toggle{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 20px;
+        border-radius: 50px;
+        outline: 1px solid rgba(0, 0, 0, 0.165);
+        margin: 5px 0;
+        color: var(--branding-success);
+    }
+    .offcanvas .mobile_toggle span{
+        line-height: 0;
+    }
+    .offcanvas .dropdown-menu{
+        width: 100%;
+        border-radius: 5px;
+        margin: 0;
+        border: 1px solid #00b2062c;
+    }
+    .offcanvas .dropdown-menu a{
+        padding: 10px;
+    }
+        /* Offcanvus End */
+
+        /* Banner Start */
+    #banner .offer{
+        left: 85%;
+        top: -3%;
+    }
+    #banner .contains{
+        text-align: center;
+    }
+    #banner .contains h2{
+        font-size: 45px;
+}
+    #banner .contains p{
+        font-size: 17px;
+}
+    #banner .contains a{
+        margin-bottom: 20px;
+    }
+    #banner .next{
+    right: -5%;
+    top: 250px;
+}
+    #banner .prev{
+    left: -5%;
+    top: 250px;
+}
+    .slick-track{
+        padding-top: 20px;
+    }
+        /* Banner End */
+        
+        /* Multiple Slider Start */
+    /* #product_slider{
+        margin-bottom: 80px;
+    } */
+    #product_slider .top h4{
+    font-size: 30px;
+}
+    #product_slider .product_child{
+        width: 100%;
+        display: inline-block;
+    }
+    #product_slider .product_parent_sliders{
+    margin: -2px;
+}
+    #product_slider .product_parent_sliders .next{
+        right: 0;
+        top: -50px;
+    }
+    #product_slider .product_parent_sliders .prev{
+        left: 0;
+        top: -50px;
+    }
+        /* Multiple Slider End */
+
+        /* Facilities Start */
+    #facilities{
+        margin: 10px;
+    }
+    #facilities .child_1{
+    border: 1px solid var(--gray-scale-gray-–-100);
+    border-radius: 8px 8px 0 0;
+    }
+    #facilities .child_2{
+        border-radius: 0;
+    }
+    #facilities .child_3{
+        border-radius: 0;
+    }
+    #facilities .child_4{
+        border-radius: 0 0 8px 8px;
+    }
+        /* Facilities End */
+
+        /* Product Start */
+    #product .container{
+        padding: 0 30px;
+    }
+        /* Product End */
+
+        /* offer Card Start */
+    #offer_card .card_box{
+        width: calc(100% - 12px);
+        /* margin: 10px; */
+    }
+    #offer_card .cart_1 {
+        padding: 40px 150px 0 24px;
+    }
+    #offer_card .cart_2 .contains{
+    padding: 40px 8px 0px 180px;
+    }
+    #offer_card .cart_3{
+        padding: 40px 150px 0 24px;
+    }
+        /* offer Card End */
+
+        /* Timer Start */
+    #counter{
+        background: var(--gray-scale-gray-–-50) !important;
+        padding: 50px 0;
+    }
+    #counter .countdown li{
+        padding: 10px;
+    }
+    #counter .countdown li:first-child{
+        margin-left: -20px;
+    }
+    #counter .heading span{
+        font-size: 20px;
+        display: block;
+        padding-bottom: 10px;
+    }
+    #counter .heading h4{
+        font-size: 35px;
+    }
+        /* Timer End */
+
+        /* Video Start */
+    #video .container{
+        padding: 20px;
+    }
+    #video .information h4{
+        display: none;
+    }
+    #video .information span{
+        display: none;
+    }
+    #video .information{
+        top: 93%;
+        left: 0;
+        padding: 60px;
+    }
+        /* Video End */
+
+        /*  news_card Start  */
+    #news_card{
+        margin-top: 250px;
+        margin-left: 5%;
+    }
+    #news_letter .form{
+        padding: 0;
+        width: auto;
+    }
+        /*  news_card End */
+
+    /* News Letter Start */
+    #news_letter .cart_2{
+        text-align: center;
+        padding: 20px 0;
+    }
+    /* News Letter End */
+
+        /* Footer Start */
+    #footer{
+        background: var(--gren-gray-scale-900);
+    }
+    #footer .contains{
+        text-align: center;
+        padding-bottom: 30px;
+    }
+    #footer .second_footer{
+        margin-bottom: 70px
+    }
+    #footer .second_footer .payment{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+        /* Footer End */
+
+
+                /* Product Details */
+        /* Details Header Start */
+    #details_header{
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        padding: 20px 0;
+    }  
+        /* Details Header End */
+
+        /* Chinese Cabbage Start */
+    #cabbage_details .up_arrow{
+        display: none !important;
+    }
+    #cabbage_details .down_arrow{
+        display: none !important;
+    }
+    #cabbage_details .cabbage_details_image{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+    .magnifier{
+        left: 5px !important;
+    }
+    #cabbage_details .head h4{
+        font-size: 28px;
+    }
+    #cabbage_details .head p{
+        margin-bottom: 0;
+    }
+        /* Chinese Cabbage End */
+
+
+ }
